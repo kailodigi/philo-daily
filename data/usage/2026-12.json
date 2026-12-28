@@ -11,6 +11,22 @@
   },
   "runs": [
     {
+      "date": "2026-12-28",
+      "workflow_run_id": "52212350380",
+      "model": "qwen-plus",
+      "status": "failure",
+      "api_attempts": 1,
+      "successful_calls": 1,
+      "search_calls": 1,
+      "input_tokens": 2097,
+      "output_tokens": 1309,
+      "total_tokens": 3406,
+      "estimated_model_cost_cny": 0.004296,
+      "estimated_search_cost_cny": 0.05,
+      "estimated_total_cost_cny": 0.054296,
+      "estimated_total_cost_usd": 0.007757
+    },
+    {
       "date": "2026-12-27",
       "workflow_run_id": "52044799297",
       "model": "qwen-plus",
@@ -443,5 +459,5 @@
       "estimated_total_cost_usd": 0.022134
     }
   ],
-  "updated_at": "2026-12-27T10:33:00+08:00"
+  "updated_at": "2026-12-28T10:50:54+08:00"
 }
